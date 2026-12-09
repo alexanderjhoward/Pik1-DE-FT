@@ -6,6 +6,8 @@ Source data can be found at Zenodo (DOI:10.5281/zenodo.24174238). To reproduce o
 * Pik1_DEFT_Source_Data.zip (unzipped) in Data/Source/
 * YSD_Analysis_Source_Data.zip (unzipped) in YSD_Analysis/Source/
 
+The NUDT15 MAVE data collected by [Suiter *et al.*, 2020](https://www.pnas.org/doi/suppl/10.1073/pnas.1915680117) can be found under the [Supporting Information](https://www.pnas.org/doi/suppl/10.1073/pnas.1915680117#supplementary-materials) section of their paper. A copy of the file version used in this project is included in the Pik1_DEFT_Source_Data.zip folder to ensure replicability.
+
 ## Analysis
 All analyses were completed in R or Python. RStudio was used to run the R scripts and Google Collab (T4 GPU) was used to run the Python scripts.
 
