@@ -2,7 +2,7 @@
 This repository contains all scripts used in the paper "Combining Directed Evolution with Machine Learning Enables Accurate Genotype-to-Phenotype Predictions".
 
 ## Data
-Source data can be found on Zenodo (DOI:10.5281/zenodo.24174238). To reproduce our modeling/figures, download our data directories from Zenodo and place the contents of each directory in the following locations:
+Source data can be found on Zenodo (DOI:10.5281/zenodo.24174238). To reproduce our modeling/figures, download our data directories and place the contents of each directory in the following locations:
 * Pik1_DEFT_Source_Data.zip in Data/Source/ (only include contents of the unzipped directory)
 * YSD_Analysis_Source_Data.zip in YSD_Analysis/Source/ (only include contents of the unzipped directory)
 
